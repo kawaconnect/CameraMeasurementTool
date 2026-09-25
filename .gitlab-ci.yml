@@ -131,7 +131,7 @@ test:
 build-linux:
   extends: .linux
   stage: build
-  image: ubuntu:22.04
+  image: ubuntu:26.04
   needs: [test]
   variables:
     DEBIAN_FRONTEND: noninteractive
@@ -176,7 +176,7 @@ build-linux:
 build-linux-flatpak:
   extends: .linux
   stage: build
-  image: ubuntu:24.04
+  image: ubuntu:26.04
   needs: [build-linux]
   variables:
     DEBIAN_FRONTEND: noninteractive
